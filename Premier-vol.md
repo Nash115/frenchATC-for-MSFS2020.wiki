@@ -24,9 +24,23 @@ Cependant, ce mod est au début de son développement. C'est pour cela qu' il y 
         - auto : fréquence d'auto information (fonctionne de la même manière que 'all' mais permet d'avoir une fréquence sans contrôleur)
 
 
->- Dans le dossier '/assets/airports' vous trouverez le fichier 'example.json' Copiez le et donnez lui le nom du code OACI de votre aéroport (exemple : "LFPO.json"). Ce fichier contiendra toutes les informations concernant votre aéroport. Modifiez le pour que les informations soient celles de votre aéroport.
+>- Dans le dossier '/assets/airports' vous trouverez le fichier 'example.json' Copiez le et donnez lui le nom du code OACI de votre aéroport (exemple : "LFPO.json"). Ce fichier contiendra toutes les informations concernant votre aéroport. Modifiez le pour que les informations soient celles de votre aéroport. Voici une description des paramètres attendus :
+
+- name : nom de l'aéroport
+- OACI : code OACI de l'aéroport
+- rwyTakeoff : piste dédiée aux décollages ex:  "rwyTakeoff":"17",
+- rwyLanding : piste dédiée aux atterrissages ex:  "rwyLanding":"04L",
+- runways : attribue aux pistes les points d'arrêts nécessaires
+    - a chaque piste est attribuée un ou plusieurs points d'arrêts : ex :
+        runways:{
+            "17":["Echo"],
+            "04L":["Alpha","Delta"]
+        }
+- frequency: définie les fréquences concernant l'aéroport
+    - grd : fréquence sol (ground) ex :  "grd":"121.805"
+    - twr : fréquence tour (tower) ex :  "twr":"118.625"
+    - app : fréquence approche (approach) ex :  "app":"118.625"
 
 
-
-Une fois votre fichier créé, vous pouvez simplement le partager à la communauté grâce à github ou alors l'envoyer dans la [discussion dédiée](https://github.com/Nash115/frenchATC-for-MSFS2020/discussions/new?category=new-airport-created-by-community)
+Une fois votre fichier créé, si vous le désirez, vous pouvez simplement le partager à la communauté grâce à github ou alors l'envoyer dans la [discussion dédiée](https://github.com/Nash115/frenchATC-for-MSFS2020/discussions/new?category=new-airport-created-by-community)
 Merci pour votre aide !
