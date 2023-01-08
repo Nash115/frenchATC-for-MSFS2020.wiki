@@ -1,4 +1,4 @@
-Besoin d'aide ? Envoyez nous un message pour que l'on puisse vous aider.
+Besoin d'aide ? [Envoyez nous un message](https://github.com/Nash115/frenchATC-for-MSFS2020/discussions/new?category=help) pour que l'on puisse vous aider.
 
 Avant de lancer le mod, installez les librairies nécessaires avec le fichier "librairies_installer.bat".
 
