@@ -16,7 +16,8 @@ Après avoir installé le mod et l'avoir lancé ainsi que flight simulator, vous
 Cependant, ce mod est au début de son développement. C'est pour cela qu' il y a de fortes chances que vous ne puissiez pas voler sur l'aéroport de votre choix. Cependant ce projet est libre et open source ! Vous pouvez demander à la communauté où au créateur de l'[aide](https://github.com/Nash115/frenchATC-for-MSFS2020/discussions/new?category=need-a-new-airport) pour pouvoir ajouter votre aéroport, mais également le créer vous même.
 
 **Pour ajouter les fichiers de votre aéroport :**
-## - Dans le dossier '/assets' vous trouverez le fichier 'airports-locations.json'. Ce fichier contient les positions des zones radios de tout les aéroports. Pour en ajouter, ajoutez une ligne de la même manière que les autres. Voici une description des paramètres attendus :
+## Positions fréquences radios
+- Dans le dossier '/assets' vous trouverez le fichier 'airports-locations.json'. Ce fichier contient les positions des zones radios de tout les aéroports. Pour en ajouter, ajoutez une ligne de la même manière que les autres. Voici une description des paramètres attendus :
 
 
 <code>
@@ -31,7 +32,8 @@ Cependant, ce mod est au début de son développement. C'est pour cela qu' il y 
         - auto : fréquence d'auto information (fonctionne de la même manière que 'all' mais permet d'avoir une fréquence sans contrôleur)
 </code>
 
-## - Dans le dossier '/assets/airports' vous trouverez le fichier 'example.json' Copiez le et donnez lui le nom du code OACI de votre aéroport (exemple : "LFPO.json"). Ce fichier contiendra toutes les informations concernant votre aéroport. Modifiez le pour que les informations soient celles de votre aéroport. Voici une description des paramètres attendus :
+## Fichiers informations aéroports
+- Dans le dossier '/assets/airports' vous trouverez le fichier 'example.json' Copiez le et donnez lui le nom du code OACI de votre aéroport (exemple : "LFPO.json"). Ce fichier contiendra toutes les informations concernant votre aéroport. Modifiez le pour que les informations soient celles de votre aéroport. Voici une description des paramètres attendus :
 
 <code>
 - name : nom de l'aéroport
