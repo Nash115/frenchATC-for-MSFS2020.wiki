@@ -1,5 +1,7 @@
 Bienvenue sur la page d'aide pour le téléchargement, l'installation et l'utilisation du mod !
 
+# Télécharger et installer python 
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/72687027/211048135-ba79241c-2f8c-4555-8062-0255090ed639.png">
 </p>
@@ -18,6 +20,8 @@ Bienvenue sur la page d'aide pour le téléchargement, l'installation et l'utili
 </p>
 
 **IMPORTANT** : A la fin de l'installation, si l'option "disable path limit" est disponible, il est préférable de l'activer, cela n'est pas obligatoire mais cela peut permettre d'éviter de potentiels problèmes.
+
+# Télécharger le mod
 
 - Il faut désormais installer le mod. Pour cela, rendez vous sur la page "releases" (lien 2 sur la capture d'écran):
 Pour téléchargez la dernière version :
