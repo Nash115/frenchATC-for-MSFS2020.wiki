@@ -1,6 +1,6 @@
 Besoin d'aide ? [Envoyez nous un message](https://github.com/Nash115/frenchATC-for-MSFS2020/discussions/new?category=help) pour que l'on puisse vous aider.
 
-#Lancer un vol
+# Lancer un vol
 
 Avant de lancer le mod, installez les librairies nécessaires avec le fichier "librairies_installer.bat".
 
@@ -8,7 +8,7 @@ Pour lancer le mod, lancez le fichier "atc.py" avec python 3.
 
 Après avoir installé le mod et l'avoir lancé ainsi que flight simulator, vous pourrez lancer un vol comme à votre habitude et profiter de l'ATC en Français et avec une reconnaissance vocale.
 
-#Ajouter un aéroport 
+# Ajouter un aéroport 
 
 Cependant, ce mod est au début de son développement. C'est pour cela qu' il y a de fortes chances que vous ne puissiez pas voler sur l'aéroport de votre choix. Cependant ce projet est libre et open source ! Vous pouvez demander à la communauté où au créateur de l'[aide](https://github.com/Nash115/frenchATC-for-MSFS2020/discussions/new?category=need-a-new-airport) pour pouvoir ajouter votre aéroport, mais également le créer vous même.
 
@@ -65,7 +65,7 @@ Cependant, ce mod est au début de son développement. C'est pour cela qu' il y 
 
 
 
-#Participez au projet 
+# Participez au projet 
 
 Une fois votre fichier créé, si vous le désirez, vous pouvez simplement le partager à la communauté grâce à github ou alors l'envoyer dans la [discussion dédiée](https://github.com/Nash115/frenchATC-for-MSFS2020/discussions/new?category=new-airport-created-by-community)
 Merci pour votre aide !
