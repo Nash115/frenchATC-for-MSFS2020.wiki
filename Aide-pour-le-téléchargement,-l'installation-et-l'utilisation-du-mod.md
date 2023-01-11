@@ -1,5 +1,9 @@
 Bienvenue sur la page d'aide pour le téléchargement, l'installation et l'utilisation du mod !
 
+## Liens de téléchargement :
+* **Le logiciel [Python 3](https://www.python.org/downloads/) est INDISPENSABLE pour l'exécution du programme !**
+* **Téléchargez la dernière version de l'ATC [ici](https://github.com/Nash115/frenchATC-for-MSFS2020/releases)**
+
 # Télécharger et installer python 
 
 <p align="center">
