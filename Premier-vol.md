@@ -11,6 +11,8 @@ Après avoir installé le mod et l'avoir lancé ainsi que flight simulator, vous
   <img src="https://user-images.githubusercontent.com/72687027/211382255-64e38c61-e366-4ef4-9c31-96eaec2b620f.png">
 </p>
 
+**Pour vous aider, vous pouvez lire le fichier 'phraséologie.txt' afin de connaitre les mots à employer pour vous faire comprendre par l'ATC.**
+
 # Ajouter un aéroport 
 
 Cependant, ce mod est au début de son développement. C'est pour cela qu' il y a de fortes chances que vous ne puissiez pas voler sur l'aéroport de votre choix. Cependant ce projet est libre et open source ! Vous pouvez demander à la communauté où au créateur de l'[aide](https://github.com/Nash115/frenchATC-for-MSFS2020/discussions/new?category=need-a-new-airport) pour pouvoir ajouter votre aéroport, mais également le créer vous même.
