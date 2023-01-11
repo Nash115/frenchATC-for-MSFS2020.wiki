@@ -1,3 +1,5 @@
+Besoin d'aide ? [Envoyez nous un message](https://github.com/Nash115/frenchATC-for-MSFS2020/discussions/new?category=help) pour que l'on puisse vous aider.
+
 Bienvenue sur la page d'aide pour le téléchargement, l'installation et l'utilisation du mod !
 
 ## Liens de téléchargement :
