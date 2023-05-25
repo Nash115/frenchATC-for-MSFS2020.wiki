@@ -33,6 +33,7 @@ Cependant, ce mod est au début de son développement. C'est pour cela qu' il y 
         - all : fréquence sol, tour et approche (cela permet d'utiliser une seule zone pour les 3 fréquences qui peuvent être identiques ou différentes)
         - auto : fréquence d'auto information (fonctionne de la même manière que 'all' mais permet d'avoir une fréquence sans contrôleur)
 </code>
+**Chaque aéroport doit avoir une fréquence sol et une fréquence tour, même si elles sont identiques**
 
 ## Fichiers informations aéroports
 - Dans le dossier '/assets/airports' vous trouverez le fichier 'example.json' Copiez le et donnez lui le nom du code OACI de votre aéroport (exemple : "LFPO.json"). Ce fichier contiendra toutes les informations concernant votre aéroport. Modifiez le pour que les informations soient celles de votre aéroport. Voici une description des paramètres attendus :
