@@ -20,7 +20,7 @@ Bienvenue sur la page d'aide pour le téléchargement, l'installation et l'utili
 
 - Téléchargez la dernière version pour Windows. Ouvrez le fichier téléchargé.
 
-**IMPORTANT** : Durant l'installation il est indispensable d'activer cela :
+### **IMPORTANT** : Durant l'installation il est indispensable d'activer cela :
 <p align="center">
   <img src="https://user-images.githubusercontent.com/72687027/211050004-a3c57ee5-c470-4b54-bec4-f9e4f6aa16cc.png">
 </p>
