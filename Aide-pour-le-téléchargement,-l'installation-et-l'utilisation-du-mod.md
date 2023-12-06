@@ -39,7 +39,4 @@ Cliquez sur le premier fichier .zip
 **Vous avez téléchargé le mod ! Pour l'utiliser, il faudra simplement exécuter le fichier "atc.py" avec python**
 
 
-Si vous rencontrez le moindre problème, demandez de l'aide [ici](https://github.com/Nash115/frenchATC-for-MSFS2020/discussions/new?category=help)
-
-
 [Vous pouvez effectuer votre premier vol !](https://github.com/Nash115/frenchATC-for-MSFS2020/wiki/Premier-vol)
